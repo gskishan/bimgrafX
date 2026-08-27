@@ -122,7 +122,11 @@ override_doctype_class = {
     "Employee Onboarding": "bimgrafx.overrides.employee_boarding_controller.CustomEmployeeBoardingController",
 	"Employee Separation": "bimgrafx.overrides.employee_separation.CustomEmployeeSeparation"
 }
-
+extend_doctype_class = {
+	"Report": [
+		"bimgrafx.overrides.report.ReportXLSXMixin"
+	]
+}
 # Document Events
 # ---------------
 # Hook on document methods and events
